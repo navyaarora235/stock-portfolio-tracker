@@ -34,7 +34,7 @@ function Login() {
 
   return (
     <div className="container">
-<form className="card">
+<form className="card" onSubmit={handleSubmit}>
         <h2 style={styles.heading}>Login</h2>
 
         <input
